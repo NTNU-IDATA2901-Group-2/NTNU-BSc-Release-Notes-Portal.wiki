@@ -23,7 +23,6 @@ The project will be available as a downloadable docker image that can be ran on 
 # User manual
 
 
-
 # Testing
 Bruno was used for testing of the api endpoints exposed by the spring-boot backend. 
 
