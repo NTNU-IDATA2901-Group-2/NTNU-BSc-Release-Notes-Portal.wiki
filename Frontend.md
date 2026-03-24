@@ -1,13 +1,3 @@
-## How to run
-### Requirements
-
-
-### Instructions
-
-## Technologies
-
-
-
 ## Design
 
 ### Wireframes
