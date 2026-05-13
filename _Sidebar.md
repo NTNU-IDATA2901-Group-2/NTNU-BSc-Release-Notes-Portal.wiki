@@ -3,5 +3,5 @@
 - [Requirements](Requirements)
 - [Process](Process)
 - [System](System)
-  - [Frontend](System-Frontend)
-  - [Backend](System-Backend)
+  - [Frontend](Frontend)
+  - [Backend](Backend)
