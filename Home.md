@@ -8,5 +8,5 @@ This project was developed as the final part of the Computer Engineer Bachelors 
 | Page | Description |
 |------|-------------|
 | [Process](Process) | Describes the work process |
-| [Requirements](Requirements.md) | Describes requirements of the application like usecase and user stories |
+| [Requirements](Requirements) | Describes requirements of the application like usecase and user stories |
 | [System](System) | Description of the application from a higher perspective |
