@@ -16,6 +16,12 @@ The customer is an external user, that uses solwr's software solutions for their
 Every user is considered a visitor when not yet authenticated. This user needs the ability to sign in to be elevated to either administrator or customer roles
 
 
+## User stories
+The following image shows the user stories provided for this project. 
+
+![User Stories](https://github.com/NTNU-IDATA2901-Group-2/NTNU-IDATA2901-Admin/blob/main/Reports%20Screenshots/User%20Stories.png)
+
+
 ## Use-case diagram
 This diagram shows what the different actions the users of the application should be able to perform.
 ![Use-Case v1.3](https://github.com/NTNU-IDATA2901-Group-2/NTNU-IDATA2901-Admin/blob/main/Use-Case%20diagrams/Use-Case%20Diagram%20v1.3.png)

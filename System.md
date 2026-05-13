@@ -6,7 +6,7 @@
 # System Architecture
 The system is designed as a monolith with the spring-boot backend application serving the frontend.
 
-![System Architecture](https://github.com/NTNU-IDATA2901-Group-2/NTNU-IDATA2901-Admin/blob/main/System%20Diagram/System%20Diagram.png)
+![System Architecture](https://github.com/NTNU-IDATA2901-Group-2/NTNU-IDATA2901-Admin/blob/main/System%20Diagram/System%20Diagram%20Light.png)
 
 
 # Authentication flow
