@@ -1,3 +1,17 @@
+## Technologies
+
+| Technology | Role |
+|------------|------|
+| Vue.js | JS Framework | 
+| TailwindCSS | CSS Framework |
+| Shadcn-Vue | Component Library |
+| TypeScript | Scripting Language |
+| Tanstack Query | Cache- and query library |
+| Axios | API Library |
+| PNPM | Package Manager |
+| ESLint | Linter |
+
+
 ## Design
 
 ### Wireframes

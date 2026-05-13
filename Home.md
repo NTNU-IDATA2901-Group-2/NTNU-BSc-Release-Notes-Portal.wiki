@@ -7,8 +7,6 @@ This project was developed as the final part of the Computer Engineer Bachelors 
 
 | Page | Description |
 |------|-------------|
-| [Process]([./Process.md](https://github.com/NTNU-IDATA2901-Group-2/NTNU-BSc-Release-Notes-Portal/wiki/Process)) | Describes the work process |
-| [Requirements]([./Requirements.md](https://github.com/NTNU-IDATA2901-Group-2/NTNU-BSc-Release-Notes-Portal/wiki/Requirements)) | Describes requirements of the application like usecase and user stories |
-| [System](https://github.com/NTNU-IDATA2901-Group-2/NTNU-BSc-Release-Notes-Portal/wiki/System) | Description of the application from a higher perspective |
-| [Backend](https://github.com/NTNU-IDATA2901-Group-2/NTNU-BSc-Release-Notes-Portal/wiki/Backend) | Description of backend specific technologies and diagrams |
-| [Frontend]([./Frontend.md](https://github.com/NTNU-IDATA2901-Group-2/NTNU-BSc-Release-Notes-Portal/wiki/Frontend)) | Description of frontend specific technologies and diagrams |
+| [Process](Process) | Describes the work process |
+| [Requirements](Requirements.md) | Describes requirements of the application like usecase and user stories |
+| [System](System) | Description of the application from a higher perspective |
